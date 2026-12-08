@@ -1,0 +1,2 @@
+# ambayws
+🚀 Deployed via Bot
